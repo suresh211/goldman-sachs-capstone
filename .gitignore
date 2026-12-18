@@ -1,0 +1,10 @@
+# Data files: not shared
+*.csv
+genai/output/high_risk_watchlist.csv
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+
+# Local settings
+.env

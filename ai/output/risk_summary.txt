@@ -1,0 +1,37 @@
+GOLDMAN SACHS CONSUMER LOANS - RISK ALERT SUMMARY
+Aggregated figures only. No customer-level data.
+
+PORTFOLIO
+  Total loans:                 270,299
+  Open loans:                  176,075
+  Bad-loan rate (resolved):    19.0%
+  Delinquent loans:            5,614
+  Amount at risk (delinquent): $93.4M
+
+HIGH-RISK OPEN LOANS (watchlist)
+  Loans flagged:               27,399 (15.6% of open loans)
+  Funded amount flagged:       $561.8M
+  Reason (a loan can have more than one):
+    Delinquent   5,614
+    Grade E-G    9,058
+    PTI > 15%    15,733
+
+  Flagged loans by grade:
+    A: 2,718 loans, $67.4M
+    B: 4,708 loans, $104.7M
+    C: 6,264 loans, $132.5M
+    D: 4,651 loans, $96.5M
+    E: 6,763 loans, $116.8M
+    F: 1,760 loans, $33.4M
+    G: 535 loans, $10.5M
+
+  Top 5 states by flagged funded amount:
+    CA: $71.7M
+    TX: $47.6M
+    NY: $45.1M
+    FL: $44.2M
+    IL: $22.3M
+
+CHECKS
+  Total loans = 270,299?      PASS
+  Delinquent  = 5,614?        PASS
